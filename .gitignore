@@ -216,3 +216,26 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# dataInfo
+data
+dataExtra
+
+.env
+*.xlsx
+*.csv
+mlruns/
+__pycache__/
+
+data/
+outputs/*.csv
+.ipynb_checkpoints/
+*.env
+data/
+dataExtra/
+outputs/*.csv
+mlruns/
+__pycache__/
+.ipynb_checkpoints/
+.env
+*.env
